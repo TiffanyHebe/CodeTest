@@ -9,7 +9,7 @@
 Pod::Spec.new do |s|
   s.name             = 'ASMacro'
   s.version          = '0.1.0'
-  s.summary          = 'A short description of ASMacro.'
+  s.summary          = '测试代码'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
@@ -17,15 +17,13 @@ Pod::Spec.new do |s|
 #   * Write the description between the DESC delimiters below.
 #   * Finally, don't worry about the indent, CocoaPods strips it!
 
-  s.description      = <<-DESC
-TODO: Add long description of the pod here.
-                       DESC
+  s.description      = '测试代码详细介绍'
 
   s.homepage         = 'https://github.com/TiffanyHebe/ASMacro'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'TiffanyHebe' => 'lx4ever@163.com' }
-  s.source           = { :git => 'https://github.com/TiffanyHebe/ASMacro.git', :tag => s.version.to_s }
+  s.source           = { :git => 'git@github.com:TiffanyHebe/CodeTest.git', :tag => s.version.to_s }
   # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
   s.ios.deployment_target = '10.0'
